@@ -82,6 +82,8 @@ button{font-family:inherit}
 #nameplate.on{display:block}
 #nameplate.gyro{background:linear-gradient(90deg,#5a6a9a,#7a62c2)}
 #nameplate.ara{background:linear-gradient(90deg,#6a8fe8,#b07cf0)}
+#nameplate.selene{background:linear-gradient(90deg,#5a86b8,#9fb4e0)}
+#nameplate.observer{background:linear-gradient(90deg,#2a2060,#5a3aa0)}
 #nameplate.shiro{background:linear-gradient(90deg,#8aa3d8,#e0b6e6)}
 #text{font-size:calc(clamp(15px,2.2vw,23px)*var(--fs));line-height:1.7;min-height:3.4em;white-space:pre-wrap;color:#f3f6ff;text-shadow:0 1px 3px rgba(0,0,0,.5)}
 #text.think{font-style:italic;color:#d7e2ff}
